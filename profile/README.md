@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Montaki-Technologies/.github/main/profile/banner.svg" alt="Montaki Technologies. Making Digital Presence Better." width="100%">
+<img src="https://raw.githubusercontent.com/Montaki-Technologies/.github/main/profile/banner.svg" alt="Montaki. Making Digital Presence Better." width="100%">
 
 <br>
 
 **Websites that perform. Marketing that compounds. One team, both done properly.**
 
-[montaki.in](https://montaki.in) · New Delhi, India
+[montaki.in](https://montaki.in) · [Instagram](https://www.instagram.com/montakihq/) · [LinkedIn](https://www.linkedin.com/company/montakihq/) · New Delhi, India
 
 </div>
 
@@ -70,6 +70,8 @@ Montaki was founded by **Mayank Kumar**, an active WordPress contributor (Commun
 | :-- | :-- |
 | Website | [montaki.in](https://montaki.in) |
 | Email | [connect@montaki.in](mailto:connect@montaki.in) |
+| Instagram | [@montakihq](https://www.instagram.com/montakihq/) |
+| LinkedIn | [Montaki on LinkedIn](https://www.linkedin.com/company/montakihq/) |
 | Phone | [+91 70116 57355](tel:+917011657355) |
 | Location | New Delhi, India |
 
