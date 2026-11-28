@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Montaki Technologies. Making Digital Presence Better.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1530"/>
+      <stop offset="1" stop-color="#10224f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#185ce3" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#185ce3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+  <rect x="80" y="82" width="44" height="6" rx="3" fill="#185ce3"/>
+  <text x="80" y="128" font-family="'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace" font-size="16" letter-spacing="4" fill="#8fb0f5">MONTAKI TECHNOLOGIES</text>
+  <text x="80" y="214" font-family="'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="76" letter-spacing="-2" fill="#ffffff">Making Digital</text>
+  <text x="80" y="292" font-family="'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="76" letter-spacing="-2" fill="#ffffff">Presence <tspan font-family="'Instrument Serif',Georgia,'Times New Roman',serif" font-style="italic" font-weight="400" font-size="92" fill="#4d8aff">Better.</tspan></text>
+  <g transform="translate(1010 70)" fill="none" stroke="#185ce3" stroke-width="2" opacity="0.9">
+    <rect x="0" y="0" width="190" height="190" rx="28" stroke-opacity="0.35"/>
+    <rect x="30" y="30" width="130" height="130" rx="20" stroke-opacity="0.6"/>
+    <rect x="60" y="60" width="70" height="70" rx="12" fill="#185ce3" stroke="none"/>
+  </g>
+</svg>
