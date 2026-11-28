@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Montaki-Technologies/.github/main/profile/banner.svg" alt="Montaki. Making Digital Presence Better." width="100%">
+<img src="https://raw.githubusercontent.com/Montaki-Technologies/.github/main/profile/banner.svg?v=2" alt="Montaki. Making Digital Presence Better." width="100%">
 
 <br>
 
